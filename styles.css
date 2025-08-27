@@ -1,0 +1,47 @@
+body{
+    background-color: #FFDBB6;
+}
+
+.screen{
+    padding-left: 40%;
+    padding-right: 40%;  
+    background-color: #5D688A;
+    
+}
+
+.screen p{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:#F7A5A5;
+}
+
+
+.buttons{
+   padding-left: 5%;
+
+}
+
+.buttons button{
+
+    width: 30%;  
+    height: auto; 
+    padding: 10px;
+    background-color: #FFF2EF;
+    color:#5D688A;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.title{
+    padding-top: 5%;
+    text-align: center;
+    color: #5D688A;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 400%;
+}
+
+
+.calculator{
+    background-color: #F7A5A5;
+    margin-left: 38%;
+    margin-right: 40%;
+}
+
